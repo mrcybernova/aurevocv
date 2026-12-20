@@ -1,4 +1,4 @@
-# Aurevo — streaming Platform Frontend
+# Aurevo — Streaming Platform Frontend
 Live Example: https://aurevocv.cv/
 
 A React (Vite) frontend for the movies + music + music-videos streaming
